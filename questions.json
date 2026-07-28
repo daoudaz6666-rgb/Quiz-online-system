@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Quelle est la capitale de la France ?",
+    "choices": {
+      "A": "Lyon",
+      "B": "Marseille",
+      "C": "Paris",
+      "D": "Toulouse"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Dans quel pays se trouve la grande muraille ?",
+    "choices": {
+      "A": "Inde",
+      "B": "Chine",
+      "C": "Japon",
+      "D": "Corée du Sud"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Combien de couleurs y a-t-il dans un drapeau tricolore classique ?",
+    "choices": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "1"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Quelle est la formule chimique de l'eau ?",
+    "choices": {
+      "A": "CO2",
+      "B": "H2O",
+      "C": "O2",
+      "D": "NaCl"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Quel langage est principalement utilisé pour le développement web côté client ?",
+    "choices": {
+      "A": "Python",
+      "B": "C#",
+      "C": "JavaScript",
+      "D": "Java"
+    },
+    "answer": "C"
+  }
+]
